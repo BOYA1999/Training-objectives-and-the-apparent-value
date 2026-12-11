@@ -1,0 +1,16 @@
+{
+  "external_outcomes.csv": "6c0cafc5a385bcf3e08fb4c140cf27773ec2a1eb1a9eb108481d838e922bd33a",
+  "adjudication_qc.json": "bc749d9ea53fde56de3bf560935366813d86a19a67d1a59c1a2b5764ee859e55",
+  "evaluation/cells.csv": "63710f39493e72ca6e32f520557e0d3effc4ea60b5c6cc9001dc1c4364d8e9d1",
+  "evaluation/contrasts.csv": "60598b26797c55f94bc48c2b429fb460c0e164d1fa10197ae7fc72aa46ec77a4",
+  "evaluation/replication.csv": "cdc67efc4af9a394f1e77e23454b3ae5c156df6c264a510aa01e0c40c2ec13a9",
+  "evaluation/seed_summary.csv": "d4d3210571446350613563f85fbe7f15843cd80dc0f99e264a21339c74c18669",
+  "evaluation/primary_scaffold_intervals.csv": "cd1766d1355bcc3a270efd97d6e44ae7235ef3a346e7df7eb78b938852401297",
+  "repaired/external_outcomes.csv": "2992f3d1c17447c43b58b07bbd0e4365b3ed656d832fd5dd0bb87d6484906b07",
+  "repaired/adjudication_qc.json": "325028ebd68c9294df71c83c1c2ba985cabcdaa858096f7fe9b2bd7d74a87e9d",
+  "repaired/evaluation/cells.csv": "24583f52bfd0ab980307241b535108b568d1ffb48eaa6ac380d0580976a30e0d",
+  "repaired/evaluation/contrasts.csv": "9f22b754a39c74bb571c5b875d46b879ce3866bed71c145fa7dcbddb48ce0c07",
+  "repaired/evaluation/replication.csv": "d0c697b669cb634e603ad2d481e18ba29d079c4b3956f8131b655b0259ddc7d0",
+  "repaired/evaluation/seed_summary.csv": "5fd9003a893ae95f1e7e1405708c0b9ef3db8b56ba01d4a47626b3532b36d0f1",
+  "repaired/evaluation/primary_scaffold_intervals.csv": "976729bb07c8974a21ce739c567f7c06251c16dc158108d517730ea0ea86e29a"
+}

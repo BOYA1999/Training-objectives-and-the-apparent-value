@@ -46,7 +46,7 @@ Two further files retain the original scientific logic with documented repositor
 - `scripts/prepare_registry.py`: construct the value-blind candidate registry and remove connectivity overlaps; shared inputs now resolve under `../analysis_source/`.
 - `scripts/fit_external.py`: fit the frozen-embedding 3 by 3 design across five seeds; shared imports/inputs now resolve under `../analysis_source/`, and read-audit identifiers and input-hash keys are relative to the repository root. The guard against reading test outcomes during fitting is retained.
 
-These six scripts write outputs. They are supplied for inspection and reconstruction in a separate working copy, not as the standard-library replay command validated above. Restoring their inputs and dependencies is required before running them. No end-to-end raw-data reconstruction or new model fit was performed for this release.
+These six scripts write outputs in a separate working copy. The standard-library replay above uses saved scores and labels. Use [the raw-replay command](RAW_REPLAY.md) to reconstruct both readings from the PubChem files, or use the [source-input rebuild](../rebuild/README.md) to refit the prediction grid before adjudication.
 
 ## Inputs needed beyond the supported replay
 

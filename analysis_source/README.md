@@ -1,8 +1,8 @@
 # Scientific fitting and evaluation source
 
-This directory contains 32 author-written Python source files used by the manuscript's computational analyses, preserving their original relative layout. It complements the runnable frozen-result replays in `../reproducibility/` and `../tox21/` by exposing feature construction, objectives, fitting, selection and evaluation.
+This directory preserves the original relative layout of the scientific scripts. It complements the frozen-result replays by exposing feature construction, objectives, fitting, selection and evaluation. The source-input workflow adds the PXR and NCATS preparation steps and was executed in a separate working directory. See the [current reproduction instructions](../rebuild/README.md) for the commands and verified scope.
 
-This is a source release, not a self-contained training distribution. Raw data, prepared intermediate tables, archived participant submissions, pretrained weights, third-party implementations and feature caches are not bundled here. No new fitting or embedding extraction was run. Source syntax, provenance, dependency relationships and four path-only adaptations were checked. Numerical replay validation is reported separately by the replay packages. Historical sources and frozen archives remain unchanged.
+Raw data, prepared intermediate tables, archived participant submissions, pretrained weights, third-party implementations and feature caches are obtained separately. The original 32-file manifest preserves its historical checks, dependencies and four path-only adaptations. The later refits and raw-input validation have their own output checks. Historical sources and frozen archives remain unchanged.
 
 ## Source map
 

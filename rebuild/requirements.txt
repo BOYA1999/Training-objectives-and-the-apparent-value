@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.8.0
+rdkit==2026.3.3
+lightgbm==4.6.0
+transformers==5.10.2
+tokenizers==0.22.2
+pyarrow==17.0.0
+pydantic==2.12.5
+xxhash==4.1.0

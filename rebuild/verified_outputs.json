@@ -1,0 +1,24 @@
+{
+  "status": "verified",
+  "output_sha256": {
+    "analysis_source/cycle06/cyp2c9/structures.csv": "17330d0800e8907c6ae68d75cc9bb5e0665b30b1d32d571d0b3ef59dadcd4b8c",
+    "analysis_source/cycle06/cyp2c9/early_labels.csv": "0f4ce7e34fd6e410e3af0e2e044a1389dafd11ec2455888294475f8f7019fa00",
+    "analysis_source/cycle06/cyp2c9/late_labels.csv": "48857d32f786b52f043509687b5b2343e4c8408810b36569d3712208ed96acfc",
+    "analysis_source/cycle06/pxr/structures.csv": "f40386dc04bac3f3e8cc223895df72be4d39ee046df8668a1913590017f1cfe1",
+    "analysis_source/cycle02_data_b/pxr_prepared_train.csv": "c884fa2861630aace99bc4ae634ff2875446f59923dc53d652fed6d2609fbe77",
+    "analysis_source/cycle02_data_b/pxr_prepared_test.csv": "5b6f724f5ba85f2df10df0757a90bafe1552e6f501d545e2a1992d6bc4770cb9",
+    "analysis_source/cycle08_data/NCATS_CYP2C9_candidates.csv": "1df484e2fbb07762cd3b1b3651e7210161949864587b46cd03633d4455e7b7cc",
+    "analysis_source/cycle08_ncats/ncats_adjudicated_labels.csv": "b1db17d2b7de6a57cdf0a69afd54f24a7f0714bc39374b121f83f3706297f829",
+    "analysis_source/cycle08_ncats/ncats_external_metrics.csv": "bda8bec51ab5d212a88a0301315a070b4d19fe5ae802b40f9a941492f03eaf67",
+    "analysis_source/cycle08_ncats/mol2mol/continuous_locked_scores.csv": "f1d754dd10b926ef7b1132b8c004c2f201c3a5eec861784a59ef84b027d7f794",
+    "analysis_source/cycle08_ncats/chemgpt/continuous_locked_scores.csv": "d20c29a552a69498717c490d01daa3ea1b7acf7354a458fe41401b94a5577a7d",
+    "analysis_source/paper_revision_round2/analyses/objectives/locked_predictions.csv": "6660151f6bdb7ab2ba321aa5cd6657a6eabda18f00509b8d379228652aef694c",
+    "tox21/external_structures.csv": "039cfebcfe17410449957fc7b55464ab6a2dc0ca9a6ef7d1a20514b6d556aeef",
+    "tox21/structure_qc.json": "fa7f35d24c4e92891794e0a0a958926258a1a13f23479745f8b7be594cf7cc0c",
+    "tox21/fit/locked_predictions.csv": "f56ed235bc97dcfc04b54c1e3522cf560bebf579c8a5b2b713aa2f05852a3872",
+    "analysis_source/paper_revision_round2/analyses/objectives/seed_cells.csv": "cc218301b4ad99aece55ebade8bbb3e2e78de72bab633210c444ba69907ebd6a",
+    "analysis_source/paper_revision_round2/analyses/objectives/seed_pairs.csv": "de6d50bf7068d3112effbca7950b6fa8520348bf81a0a42297342ef847791426",
+    "analysis_source/cycle09/external/same_cohort_pairs.csv": "4e43fad4b3e3c3b4671883b7e8239ffa355212fb533a7e63da7e6e4932e3a623",
+    "analysis_source/cycle09/external/same_cohort_summary.csv": "19a7eb58f103e8b4c2c327652181ba3de65d32999b97e068d43b5db16817dbad"
+  }
+}
